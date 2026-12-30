@@ -389,9 +389,4 @@
 # print("the percentage is :",percentage,"total marks obtained :",marks)
 
 
-import random
-secret=random.choice(["r","p","s"])
-while user!="exit":
-    choose=input("choose your sign r,p,s : ")
-    if(choose=)
 
